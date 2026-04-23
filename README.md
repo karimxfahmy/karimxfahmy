@@ -1,6 +1,6 @@
 # Hi there, I'm Karim Fahmy 👋
 
-### 🎓 Computer Science Student | Full-Stack Developer | System Enthusiast
+### 🎓 Cybersecurity Student | Full-Stack Developer | System Enthusiast
 
 I'm a Bachelor of Computer Science student Majoring in Cybersecurity at the **Arab Academy for Science & Technology** with a passion for building scalable applications and system monitoring tools. I love working with modern technologies and creating solutions that make a difference.
 
@@ -24,6 +24,7 @@ I'm a Bachelor of Computer Science student Majoring in Cybersecurity at the **Ar
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Internet%20Protocol%20Suite-blue)
 
 ### Databases
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -35,6 +36,7 @@ I'm a Bachelor of Computer Science student Majoring in Cybersecurity at the **Ar
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-Security%20Tool-brightgreen?style=for-the-badge&logo=nmap)
 
 ### Core Concepts
 - Data Structures & Algorithms
@@ -42,6 +44,11 @@ I'm a Bachelor of Computer Science student Majoring in Cybersecurity at the **Ar
 - Multithreading
 - Socket Programming
 - REST APIs
+- Networking
+- Threat Analysis
+- Vulnerability Assesment 
+- Network Protocols
+- Information Security
 
 ---
 
