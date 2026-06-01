@@ -54,6 +54,16 @@ I'm a Bachelor of Computer Science student Majoring in Cybersecurity at the **Ar
 
 ## 🚀 Featured Projects
 
+### 🧠 [AlgoSelect – Multi-Algorithm Decision Engine](https://github.com/karimxfahmy/AlgoSelect)
+**Tech Stack:** `Python` `FastAPI` `React` `Tailwind` `Chart.js`
+
+A smart problem-solving assistant that picks the optimal algorithm for any given task.
+
+- 🎯 Rule-based selector choosing between DP, Greedy, Divide & Conquer, or Brute Force
+- 🔬 Experiment mode for side-by-side algorithm comparison on identical inputs
+- 📊 Interactive React dashboard with Chart.js visualizations
+- 🧾 Step-by-step decision trace explaining algorithm selection
+
 ### 🖥️ [TaskMania – System Monitor](https://github.com/karimxfahmy/TaskMania)
 **Tech Stack:** `Bash` `Docker` `InfluxDB` `React` `Flask`
 
